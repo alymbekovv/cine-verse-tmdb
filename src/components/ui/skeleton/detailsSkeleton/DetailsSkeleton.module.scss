@@ -1,0 +1,93 @@
+.details {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.content {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-56%);
+  max-width: 1200px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: #101010;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -150px;
+    height: 100%;
+    width: 250px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.301),
+      transparent
+    );
+    animation: wave 0.9s infinite;
+  }
+}
+
+@keyframes wave {
+  0% {
+    left: -150px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.titleSkeleton {
+  width: 620px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.taglineSkeleton {
+  width: 50%;
+  max-width: 500px;
+  height: 35px;
+  border-radius: 6px;
+}
+
+.metaSkeleton {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.ratingSkeleton {
+  width: 500px;
+  height: 35px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.buttonSkeleton {
+  width: 300px;
+  height: 60px;
+  border-radius: 22px;
+}
+
+.buttonFollow {
+  width: 180px;
+  height: 60px;
+  border-radius: 22px;
+}

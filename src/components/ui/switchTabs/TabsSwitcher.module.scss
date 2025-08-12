@@ -1,0 +1,66 @@
+.tabs {
+  display: flex;
+  justify-content: center; 
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 2px;
+
+  .tabItems {
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 4px; 
+
+    .tabItem {
+      min-width: 80px; 
+      height: 30px;
+      padding: 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .active {
+      color: white;
+    }
+
+    .movingBg {
+      height: 30px;
+      border-radius: 20px;
+      background: linear-gradient(to right, #8f00ff, #b832ff);
+      position: absolute;
+      top: 0;
+      transition: left 0.4s cubic-bezier(0.88, -0.35, 0.565, 1.35);
+      z-index: 0;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs {
+    border-radius: 14px;
+    padding: 1px;
+
+    .tabItems {
+      gap: 2px;
+
+      .tabItem {
+        min-width: 50px;
+        height: 26px;
+        padding: 0 6px;
+        font-size: 12px;
+      }
+
+      .movingBg {
+        height: 26px;
+        border-radius: 14px;
+      }
+    }
+  }
+}

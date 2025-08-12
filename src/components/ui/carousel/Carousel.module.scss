@@ -1,0 +1,52 @@
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+
+  .wrapper {
+    position: relative;
+  }
+
+  .carouselItems {
+    display: flex;
+    gap: clamp(10px, 2vw, 20px);
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-block: 20px;
+    -webkit-overflow-scrolling: touch;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .arrow {
+    font-size: clamp(28px, 5vw, 46px);
+    padding: 6px;
+    color: #ffffff;
+    position: absolute;
+    border-radius: 10px;
+    background: linear-gradient(to right, #8f00ff, #b832ff);
+    top: 45%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+    transition: opacity 0.3s;
+
+    &.left {
+      left: clamp(8px, 2vw, 20px);
+    }
+
+    &.right {
+      right: clamp(8px, 2vw, 20px);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel {
+    .arrow {
+      display: none;
+    }
+  }
+}

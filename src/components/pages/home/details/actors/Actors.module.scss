@@ -1,0 +1,67 @@
+.actors_container {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 0;
+
+  .title {
+    font-size: 48px;
+    font-weight: 700;
+    padding-block: 20px;
+  }
+
+  .content {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+
+    a {
+      color: #fff;
+    }
+
+    &::-webkit-scrollbar {
+      display: none;
+      height: 8px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: #444;
+      border-radius: 4px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+
+  .card {
+    min-width: 150px;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    h4 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 5px 0;
+    }
+
+    p {
+      font-size: 14px;
+      color: #aaa;
+    }
+  }
+}

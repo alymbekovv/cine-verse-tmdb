@@ -1,0 +1,43 @@
+.MovieInfo_container {
+  padding: 60px 0;
+  background: #000;
+  color: #fff;
+
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+    .left,
+    .right {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    h2 {
+      font-size: 48px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 22px;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+
+      .tag {
+        background: #fff;
+        color: #000;
+        padding: 10px 18px;
+        border-radius: 12px;
+        font-weight: 600;
+      }
+    }
+  }
+}

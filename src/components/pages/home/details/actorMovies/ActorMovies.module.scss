@@ -1,0 +1,68 @@
+.actorMovies_container {
+  padding: 50px 0;
+
+  h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #fff;
+  }
+
+  .content {
+    display: flex;
+    overflow-x: scroll;
+    gap: 20px;
+    justify-content: flex-start;
+    padding-block: 20px;
+  }
+
+  .content::-webkit-scrollbar {
+    display: none;
+  }
+
+  .card {
+    width: 256px;
+    height: 460px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .poster {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .title {
+    max-width: 230px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+  }
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    span {
+      color: #fff;
+      font-size: 14px;
+      border-radius: 10px;
+      padding: 10px;
+      background: linear-gradient(135deg, #4b0082, #8a2be2);
+    }
+  }
+
+  .date {
+    font-size: 14px;
+    font-weight: 600;
+    color: gray;
+  }
+}

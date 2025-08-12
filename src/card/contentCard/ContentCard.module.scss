@@ -1,0 +1,103 @@
+.card {
+  flex: 0 0 60vw;
+  max-width: 800px;
+  min-width: 600px;
+  height: 500px;
+  border-radius: 16px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+}
+
+
+
+.poster {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0));
+
+    display: flex;
+    align-items: flex-end;
+
+    .details {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      h2 {
+        font-size: 20px;
+        font-weight: 900;
+      }
+
+      .description {
+        width: 100%;
+        max-width: 550px;
+        font-size: 16px;
+        line-height: 1.4;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .ratings {
+        display: flex;
+        gap: 10px;
+        font-size: 14px;
+
+        span {
+          background: #2a2a3b;
+          padding: 6px 10px;
+          border-radius: 8px;
+        }
+
+        .rating {
+          background: linear-gradient(135deg, #4b0082, #8a2be2);
+        }
+      }
+
+      .buttons {
+        display: flex;
+        gap: 12px;
+        margin-top: 8px;
+
+        .watch {
+          background: linear-gradient(135deg, #4b0082, #8a2be2);
+
+          padding: 10px 20px;
+          border: none;
+          border-radius: 12px;
+          color: white;
+          font-weight: bold;
+          cursor: pointer;
+        }
+
+        .trailer {
+          background: transparent;
+          border: 1px solid #8f00ff;
+          color: #8f00ff;
+          border-radius: 12px;
+          padding: 10px 20px;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

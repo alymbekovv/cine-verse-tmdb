@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1480px;
+  padding-inline: 40px;
+  margin-inline: auto;
+}
+
+body {
+  background: #000;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  font-size: clamp(0.625rem, 0.261rem + 1.82vw, 1.625rem);
+  font-weight: 900;
+  padding-block: 30px;
+}
+
+.homePage {
+  padding-bottom: 50px;
+}
